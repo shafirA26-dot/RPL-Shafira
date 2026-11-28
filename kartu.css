@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fb;
+}
+
+h1 {
+  text-align: center;
+  color: #1F4E79;
+}
+
+.kartu-produk {
+  box-sizing: border-box;   
+  width: 250px;
+  padding: 16px;
+  border: 2px solid #1F4E79;
+  margin: 20px;
+  background-color: #EAF1F8;
+}
+
+.kartu-produk h2 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  color: #1F4E79;
+}
+
+.kartu-produk p {
+  margin: 0;
+}
